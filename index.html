@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Department of English | Noakhali Government College</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Utility Ribbon -->
+  <div class="bg-[#0D1E2E] text-[#D9BE82] text-xs border-b border-[#B8924A]/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="font-medium tracking-wide">Motto: Education is Light</span>
+        <span class="hidden sm:inline text-[#D9BE82]/40">|</span>
+        <span class="hidden sm:inline text-white/80">Est. 1 March 1963</span>
+        <span class="hidden md:inline text-[#D9BE82]/40">|</span>
+        <span class="hidden md:inline text-white/80">EIIN: 107659 • NU Code: 4201</span>
+      </div>
+      <div class="text-white/85">Maijdee Court, Sadar, Noakhali-3800, Bangladesh</div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="bg-[#06402B] text-white sticky top-0 z-40 shadow-lg border-b-2 border-[#B8924A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
+        <!-- Brand / Crest -->
+        <button data-nav="home" class="flex items-center gap-3 text-left shrink-0 focus:outline-none">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#7A1E2B] crest-ring flex items-center justify-center shrink-0">
+            <svg viewBox="0 0 48 48" class="w-7 h-7 sm:w-8 sm:h-8 text-[#E8CFA0]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 14c5-2 11-2 16 2 5-4 11-4 16-2v22c-5-2-11-2-16 2-5-4-11-4-16-2V14z"/>
+              <path d="M24 16v22"/>
+              <path d="M19 9l5-4 5 4"/>
+              <circle cx="24" cy="9" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <div class="font-serif-classic text-base sm:text-xl font-bold tracking-tight text-white">Department of English</div>
+            <div class="text-[11px] sm:text-xs text-[#D9BE82] font-medium tracking-wide">Noakhali Government College</div>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation (Separated Pills with Icons) -->
+        <nav class="hidden xl:flex items-center gap-2.5" aria-label="Primary Navigation">
+          <button data-nav="home" class="nav-pill active">
+            <i data-lucide="home" class="w-4 h-4"></i>
+            <span>Home</span>
+          </button>
+          <button data-nav="about" class="nav-pill">
+            <i data-lucide="landmark" class="w-4 h-4"></i>
+            <span>About</span>
+          </button>
+          <button data-nav="teachers" class="nav-pill">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            <span>Faculty</span>
+          </button>
+          <button data-nav="students" class="nav-pill">
+            <i data-lucide="users" class="w-4 h-4"></i>
+            <span>Students</span>
+          </button>
+          <button data-nav="staff" class="nav-pill">
+            <i data-lucide="briefcase" class="w-4 h-4"></i>
+            <span>Staff</span>
+          </button>
+          <button data-nav="admin" class="ml-1.5 px-4 py-2 rounded-lg bg-[#B8924A] text-[#0D1E2E] font-semibold text-sm hover:bg-[#D9BE82] transition inline-flex items-center gap-2 whitespace-nowrap shadow">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span>Admin Panel</span>
+          </button>
+        </nav>
+
+        <!-- Tablet Compact Navigation -->
+        <nav class="hidden lg:flex xl:hidden items-center gap-1.5" aria-label="Tablet Navigation">
+          <button data-nav="home" class="nav-pill active px-3 py-1.5 text-xs"><i data-lucide="home" class="w-3.5 h-3.5"></i><span>Home</span></button>
+          <button data-nav="about" class="nav-pill px-3 py-1.5 text-xs"><i data-lucide="landmark" class="w-3.5 h-3.5"></i><span>About</span></button>
+          <button data-nav="teachers" class="nav-pill px-3 py-1.5 text-xs"><i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i><span>Faculty</span></button>
+          <button data-nav="students" class="nav-pill px-3 py-1.5 text-xs"><i data-lucide="users" class="w-3.5 h-3.5"></i><span>Students</span></button>
+          <button data-nav="staff" class="nav-pill px-3 py-1.5 text-xs"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i><span>Staff</span></button>
+          <button data-nav="admin" class="ml-1 px-3 py-1.5 rounded-lg bg-[#B8924A] text-[#0D1E2E] font-semibold text-xs hover:bg-[#D9BE82] transition inline-flex items-center gap-1.5 whitespace-nowrap">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i><span>Admin</span>
+          </button>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-white border border-white/20 hover:bg-white/10 focus:outline-none" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#0D1E2E] border-t border-[#B8924A]/30 px-4 py-3 grid grid-cols-2 gap-2">
+      <button data-nav="home" class="px-3 py-2.5 rounded-lg text-sm font-medium text-white bg-white/5 border border-white/10 hover:bg-white/15 inline-flex items-center gap-2">
+        <i data-lucide="home" class="w-4 h-4 text-[#D9BE82]"></i><span>Home</span>
+      </button>
+      <button data-nav="about" class="px-3 py-2.5 rounded-lg text-sm font-medium text-white bg-white/5 border border-white/10 hover:bg-white/15 inline-flex items-center gap-2">
+        <i data-lucide="landmark" class="w-4 h-4 text-[#D9BE82]"></i><span>About</span>
+      </button>
+      <button data-nav="teachers" class="px-3 py-2.5 rounded-lg text-sm font-medium text-white bg-white/5 border border-white/10 hover:bg-white/15 inline-flex items-center gap-2">
+        <i data-lucide="graduation-cap" class="w-4 h-4 text-[#D9BE82]"></i><span>Faculty</span>
+      </button>
+      <button data-nav="students" class="px-3 py-2.5 rounded-lg text-sm font-medium text-white bg-white/5 border border-white/10 hover:bg-white/15 inline-flex items-center gap-2">
+        <i data-lucide="users" class="w-4 h-4 text-[#D9BE82]"></i><span>Students</span>
+      </button>
+      <button data-nav="staff" class="px-3 py-2.5 rounded-lg text-sm font-medium text-white bg-white/5 border border-white/10 hover:bg-white/15 inline-flex items-center gap-2">
+        <i data-lucide="briefcase" class="w-4 h-4 text-[#D9BE82]"></i><span>Staff</span>
+      </button>
+      <button data-nav="admin" class="px-3 py-2.5 rounded-lg text-sm font-semibold bg-[#B8924A] text-[#0D1E2E] inline-flex items-center gap-2">
+        <i data-lucide="shield-check" class="w-4 h-4"></i><span>Admin Panel</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Notice Ticker Ribbon -->
+  <div class="bg-[#7A1E2B] text-white text-xs sm:text-sm border-b border-[#B8924A]/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-3">
+      <span class="shrink-0 inline-flex items-center gap-1 px-2.5 py-0.5 rounded bg-[#B8924A] text-[#0D1E2E] font-bold text-[11px] uppercase tracking-wider">Notice</span>
+      <p id="noticeBannerText" class="truncate sm:whitespace-normal font-medium text-white/95"></p>
+    </div>
+  </div>
+
+  <!-- Main Content Area -->
+  <main class="flex-1">
+
+    <!-- ==================== HOME VIEW ==================== -->
+    <section id="view-home" class="page-view">
+      <!-- Motion Hero Slideshow -->
+      <div class="relative overflow-hidden bg-[#0D1E2E] h-[440px] sm:h-[510px] lg:h-[560px]">
+        <!-- Dynamic Slides Container -->
+        <div id="heroSlidesContainer" class="absolute inset-0"></div>
+
+        <!-- Dark Editorial Gradient Overlay -->
+        <div class="absolute inset-0 z-10 bg-gradient-to-r from-[#0D1E2E]/95 via-[#0D1E2E]/72 to-[#0D1E2E]/25 pointer-events-none"></div>
+
+        <!-- Hero Content Overlay -->
+        <div class="absolute inset-0 z-20 flex items-center">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 w-full">
+            <div class="max-w-2xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#B8924A]/20 border border-[#D9BE82]/60 text-[#F3DFB4] text-xs font-semibold mb-4 backdrop-blur-sm">
+                <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                <span>Affiliated with National University • Est. 1963</span>
+              </div>
+              <h1 class="font-serif-classic text-3xl sm:text-5xl font-bold text-white leading-tight mb-2">
+                Department of English
+                <span class="block text-xl sm:text-2xl italic font-medium text-[#E8CFA0] mt-1.5">Noakhali Government College</span>
+              </h1>
+              <p id="heroSlideCaption" class="text-white/90 text-sm sm:text-base leading-relaxed mb-6 min-h-[2.75rem] transition-opacity duration-300"></p>
+
+              <!-- Quick Student ID Search -->
+              <form id="homeQuickSearchForm" class="flex flex-col sm:flex-row gap-2.5 max-w-xl mb-5">
+                <div class="relative flex-1">
+                  <i data-lucide="search" class="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                  <input id="homeQuickSearchInput" type="text" placeholder="Search by Student ID, Reg. No., or Name..." class="w-full pl-10 pr-4 py-3 rounded-lg bg-white text-[#1F2933] text-sm shadow-lg focus:outline-none focus:ring-2 focus:ring-[#B8924A]" />
+                </div>
+                <button type="submit" class="px-5 py-3 rounded-lg btn-gold text-sm shadow-lg flex items-center justify-center gap-2 shrink-0">
+                  <span>Find Student</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </form>
+
+              <div class="flex flex-wrap gap-3">
+                <button data-nav="teachers" class="px-4 py-2 rounded-lg bg-white/15 hover:bg-white/25 text-white border border-white/30 text-sm font-medium transition backdrop-blur-sm inline-flex items-center gap-1.5">
+                  <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                  <span>Faculty Directory</span>
+                </button>
+                <button data-nav="students" class="px-4 py-2 rounded-lg bg-[#7A1E2B] hover:bg-[#962838] text-white text-sm font-medium transition inline-flex items-center gap-1.5">
+                  <i data-lucide="users" class="w-4 h-4"></i>
+                  <span>Honours &amp; Masters</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slideshow Controls (Grouped cleanly at bottom-right so text is never covered) -->
+        <div class="absolute bottom-12 right-4 sm:right-6 z-30 flex items-center gap-2.5 bg-[#0D1E2E]/70 px-3 py-1.5 rounded-full border border-white/25 backdrop-blur-sm shadow-lg">
+          <button id="slidePrevBtn" aria-label="Previous slide" class="text-white/80 hover:text-[#D9BE82] transition p-0.5">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          </button>
+          <div id="heroSlideDots" class="flex items-center gap-1.5"></div>
+          <button id="slideNextBtn" aria-label="Next slide" class="text-white/80 hover:text-[#D9BE82] transition p-0.5">
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+          <span class="w-px h-3.5 bg-white/25"></span>
+          <button id="slideTogglePlayBtn" class="text-[#D9BE82] hover:text-white transition p-0.5" title="Pause / Play Slideshow" aria-label="Toggle Slideshow Autoplay">
+            <i data-lucide="pause" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Stats Bar -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 -mt-8 relative z-30">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+          <div class="heritage-card rounded-xl p-4 sm:p-5 flex items-center gap-3.5 border-t-4 border-t-[#13293D]">
+            <div class="w-11 h-11 rounded-lg bg-[#13293D]/10 text-[#13293D] flex items-center justify-center shrink-0">
+              <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <div id="statTeachers" class="text-2xl font-bold text-[#13293D]">0</div>
+              <div class="text-xs text-[#52606D] font-medium">Faculty Members</div>
+            </div>
+          </div>
+          <div class="heritage-card rounded-xl p-4 sm:p-5 flex items-center gap-3.5 border-t-4 border-t-[#7A1E2B]">
+            <div class="w-11 h-11 rounded-lg bg-[#7A1E2B]/10 text-[#7A1E2B] flex items-center justify-center shrink-0">
+              <i data-lucide="users" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <div id="statHonours" class="text-2xl font-bold text-[#7A1E2B]">0</div>
+              <div class="text-xs text-[#52606D] font-medium">Honours Students</div>
+            </div>
+          </div>
+          <div class="heritage-card rounded-xl p-4 sm:p-5 flex items-center gap-3.5 border-t-4 border-t-[#B8924A]">
+            <div class="w-11 h-11 rounded-lg bg-[#B8924A]/15 text-[#8A6721] flex items-center justify-center shrink-0">
+              <i data-lucide="book-open" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <div id="statMasters" class="text-2xl font-bold text-[#8A6721]">0</div>
+              <div class="text-xs text-[#52606D] font-medium">Masters Students</div>
+            </div>
+          </div>
+          <div class="heritage-card rounded-xl p-4 sm:p-5 flex items-center gap-3.5 border-t-4 border-t-[#2F5D50]">
+            <div class="w-11 h-11 rounded-lg bg-[#2F5D50]/10 text-[#2F5D50] flex items-center justify-center shrink-0">
+              <i data-lucide="briefcase" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <div id="statStaff" class="text-2xl font-bold text-[#2F5D50]">0</div>
+              <div class="text-xs text-[#52606D] font-medium">Office &amp; Support Staff</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Message from the Chairman / Head of Department -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16">
+        <div class="heritage-card rounded-2xl overflow-hidden border-t-4 border-t-[#7A1E2B]">
+          <div class="grid md:grid-cols-12">
+            <div class="md:col-span-4 bg-gradient-to-br from-[#13293D] to-[#0D1E2E] text-white p-6 sm:p-8 flex flex-col items-center justify-center text-center border-b md:border-b-0 md:border-r border-[#B8924A]/40">
+              <div id="homeChairmanAvatar"></div>
+              <span class="mt-4 px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#B8924A] text-[#0D1E2E]">Chairman / Head</span>
+              <h3 id="homeChairmanName" class="font-serif-classic text-xl font-bold text-white mt-2.5"></h3>
+              <p id="homeChairmanDesig" class="text-xs text-[#D9BE82] font-medium mt-1"></p>
+              <p id="homeChairmanQual" class="text-xs text-white/70 mt-0.5"></p>
+              <button data-admin-tab="chairman" class="mt-5 px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-medium text-[#F3DFB4] inline-flex items-center gap-1.5 transition">
+                <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
+                <span>Update Chairman Info</span>
+              </button>
+            </div>
+            <div class="md:col-span-8 p-6 sm:p-9 flex flex-col justify-center">
+              <span class="text-xs font-bold uppercase tracking-widest text-[#7A1E2B]">Leadership &amp; Welcome</span>
+              <h2 class="font-serif-classic text-2xl sm:text-3xl font-bold text-[#13293D] mt-1">Message from the Chairman</h2>
+              <div class="gold-rule mt-3 mb-5"></div>
+              <blockquote id="homeChairmanMessage" class="text-sm sm:text-base text-[#3E4C59] leading-relaxed italic border-l-4 border-[#B8924A] pl-4 sm:pl-5 mb-5"></blockquote>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[#E5DEC9] text-xs text-[#52606D]">
+                <span>Department of English • Noakhali Government College</span>
+                <button data-nav="about" class="font-semibold text-[#7A1E2B] hover:text-[#13293D] inline-flex items-center gap-1">
+                  <span>Read Department History</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Academic Programs Overview -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#7A1E2B]">Academic Programs</span>
+            <h2 class="font-serif-classic text-2xl sm:text-3xl font-bold text-[#13293D] mt-1">Honours &amp; Masters Degrees</h2>
+            <div class="gold-rule mt-3"></div>
+          </div>
+          <button data-nav="about" class="text-sm font-semibold text-[#7A1E2B] hover:text-[#13293D] inline-flex items-center gap-1.5">
+            <span>Explore About Us</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="heritage-card rounded-xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold program-badge-hons">B.A. (Honours) in English</span>
+                <span class="text-xs text-[#52606D] font-medium">Introduced: 1991</span>
+              </div>
+              <h3 class="font-serif-classic text-xl font-bold text-[#13293D] mb-2">Undergraduate Honours Program</h3>
+              <p class="text-sm text-[#52606D] leading-relaxed mb-5">
+                A four-year National University curriculum covering English literature, linguistics, literary criticism, and academic writing designed to build strong analytical and communication skills.
+              </p>
+            </div>
+            <button data-jump-program="Honours" class="self-start px-4 py-2 rounded-lg btn-primary text-sm font-medium inline-flex items-center gap-2">
+              <span>View Honours Students</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <div class="heritage-card rounded-xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-semibold program-badge-masters">M.A. in English</span>
+                <span class="text-xs text-[#52606D] font-medium">Introduced: 1995</span>
+              </div>
+              <h3 class="font-serif-classic text-xl font-bold text-[#13293D] mb-2">Postgraduate Masters Program</h3>
+              <p class="text-sm text-[#52606D] leading-relaxed mb-5">
+                A one-year M.A. (Final) program specializing in advanced literary research, modern and postmodern fiction, postcolonial theory, and applied linguistics.
+              </p>
+            </div>
+            <button data-jump-program="Masters" class="self-start px-4 py-2 rounded-lg btn-burgundy text-sm font-medium inline-flex items-center gap-2">
+              <span>View Masters Students</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Faculty Section -->
+      <div class="bg-[#F2ECE0] border-y border-[#E5DEC9] py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-[#7A1E2B]">Distinguished Faculty</span>
+              <h2 class="font-serif-classic text-2xl sm:text-3xl font-bold text-[#13293D] mt-1">Department Faculty Members</h2>
+              <div class="gold-rule mt-3"></div>
+            </div>
+            <button data-nav="teachers" class="text-sm font-semibold text-[#13293D] hover:text-[#7A1E2B] inline-flex items-center gap-1.5">
+              <span>View All Faculty</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div id="homeTeachersGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </div>
+      </div>
+
+      <!-- Admin & Student Photo Callout -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+        <div class="heritage-card rounded-2xl p-6 sm:p-8 bg-gradient-to-br from-[#13293D] to-[#1D3B56] text-white border-[#B8924A]/50 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="max-w-2xl">
+            <h3 class="font-serif-classic text-xl sm:text-2xl font-bold mb-2 text-[#F3DFB4]">Central Admin Management &amp; Student Photo Portal</h3>
+            <p class="text-sm sm:text-base text-white/85 leading-relaxed">
+              Manage homepage motion slideshow photos, Chairman profile, faculty, students (name, parents, session, registration, roll, blood group), and staff records directly from the Admin Panel. Students can also upload their own portraits from their profile view.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <button data-nav="students" class="px-4 py-2.5 rounded-lg bg-white/15 hover:bg-white/25 text-white border border-white/25 text-sm font-medium transition">Student Profiles</button>
+            <button data-nav="admin" class="px-5 py-2.5 rounded-lg btn-gold text-sm inline-flex items-center gap-2">
+              <i data-lucide="settings" class="w-4 h-4"></i>
+              <span>Open Admin Panel</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT VIEW ==================== -->
+    <section id="view-about" class="page-view hidden">
+      <div class="bg-[#13293D] text-white py-12 border-b-2 border-[#B8924A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#D9BE82]">About The Department</span>
+          <h1 class="font-serif-classic text-3xl sm:text-4xl font-bold mt-1">Heritage &amp; Academic Profile</h1>
+          <p class="text-white/80 text-sm sm:text-base mt-2 max-w-2xl">History, institutional details, and academic mission of the Department of English, Noakhali Government College.</p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-12">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-4">
+            <h2 class="font-serif-classic text-2xl sm:text-3xl font-bold text-[#13293D]">A Legacy of Scholarship</h2>
+            <div class="gold-rule"></div>
+            <p class="text-sm sm:text-base text-[#3E4C59] leading-relaxed">
+              Noakhali Government College was established on 1 March 1963 and nationalized in 1968. Spanning approximately 21 acres in Maijdee Court, Sadar, Noakhali, the college stands as one of the premier centers of higher education in the region.
+            </p>
+            <p class="text-sm sm:text-base text-[#3E4C59] leading-relaxed">
+              Affiliated with Bangladesh National University (College Code: 4201), the institution launched its Honours program in 1991 and Masters (Final) program in 1995. Guided by the motto "Education is Light," the Department of English nurtures critical inquiry, literary appreciation, and eloquence.
+            </p>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="heritage-card rounded-2xl overflow-hidden p-2 bg-white">
+              <img id="aboutLibraryImg" src="images/library.jpg" alt="Department of English Library and Seminar Room" class="w-full h-72 sm:h-80 object-cover rounded-xl" />
+              <p class="text-xs text-[#52606D] text-center py-2.5 font-medium">Department Seminar &amp; Reading Hall (Representative photo — editable in Admin Panel)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Institutional Key Facts Table -->
+        <div class="heritage-card rounded-2xl overflow-hidden">
+          <div class="bg-[#13293D] text-white px-6 py-4 flex items-center gap-2">
+            <i data-lucide="landmark" class="w-5 h-5 text-[#D9BE82]"></i>
+            <h3 class="font-serif-classic text-lg font-bold">Institutional Facts</h3>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <tbody class="divide-y divide-[#E5DEC9]">
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D] w-1/3">Institution Name</th>
+                  <td class="px-6 py-3.5 text-[#3E4C59]">Noakhali Government College</td>
+                </tr>
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D]">Motto</th>
+                  <td class="px-6 py-3.5 text-[#3E4C59]">Education is Light</td>
+                </tr>
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D]">Established &amp; Nationalized</th>
+                  <td class="px-6 py-3.5 text-[#3E4C59]">Founded: 1 March 1963 • Nationalized: 1968</td>
+                </tr>
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D]">Honours &amp; Masters Programs</th>
+                  <td class="px-6 py-3.5 text-[#3E4C59]">Honours: 1991 • Masters (Final): 1995</td>
+                </tr>
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D]">Affiliation &amp; Codes</th>
+                  <td class="px-6 py-3.5 text-[#3E4C59]">Bangladesh National University • NU Code: 4201 • EIIN: 107659</td>
+                </tr>
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D]">Current Chairman / Head</th>
+                  <td id="aboutChairmanCell" class="px-6 py-3.5 text-[#3E4C59]"></td>
+                </tr>
+                <tr class="hover:bg-[#FAF7F2]">
+                  <th class="px-6 py-3.5 font-semibold text-[#13293D]">Location</th>
+                  <td class="px-6 py-3.5 text-[#3E4C59]">Maijdee Court, Sadar, Noakhali-3800, Bangladesh</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="heritage-card rounded-xl p-6 border-l-4 border-l-[#7A1E2B]">
+            <h3 class="font-serif-classic text-xl font-bold text-[#13293D] mb-2 flex items-center gap-2">
+              <i data-lucide="compass" class="w-5 h-5 text-[#7A1E2B]"></i>
+              <span>Our Mission</span>
+            </h3>
+            <p class="text-sm text-[#52606D] leading-relaxed">
+              To cultivate analytical thinking, creative expression, and global English proficiency through rigorous study of world literature, critical theory, and linguistics.
+            </p>
+          </div>
+          <div class="heritage-card rounded-xl p-6 border-l-4 border-l-[#B8924A]">
+            <h3 class="font-serif-classic text-xl font-bold text-[#13293D] mb-2 flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-5 h-5 text-[#B8924A]"></i>
+              <span>Our Vision</span>
+            </h3>
+            <p class="text-sm text-[#52606D] leading-relaxed">
+              To stand as a distinguished, research-oriented Department of English uniting classic academic traditions with modern scholarly resources to prepare enlightened leaders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FACULTY / TEACHERS VIEW ==================== -->
+    <section id="view-teachers" class="page-view hidden">
+      <div class="bg-[#13293D] text-white py-12 border-b-2 border-[#B8924A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#D9BE82]">Faculty Directory</span>
+            <h1 class="font-serif-classic text-3xl sm:text-4xl font-bold mt-1">Department Faculty</h1>
+            <p class="text-white/80 text-sm sm:text-base mt-2">Meet our honorable faculty members, designations, and academic credentials.</p>
+          </div>
+          <button data-admin-tab="teachers" class="self-start md:self-auto px-4 py-2 rounded-lg btn-gold text-sm inline-flex items-center gap-1.5">
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Add / Edit Faculty</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <!-- Search & Filter -->
+        <div class="heritage-card rounded-xl p-4 mb-8 flex flex-col md:flex-row gap-3 md:items-center justify-between">
+          <div class="relative flex-1 max-w-md">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="teacherSearchInput" type="text" placeholder="Search by name, designation, or Teacher ID..." class="input-classic pl-10" />
+          </div>
+          <div id="teacherFilterPills" class="flex flex-wrap gap-2">
+            <button data-desig="All" class="teacher-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-[#13293D] bg-[#13293D] text-white">All</button>
+            <button data-desig="Associate Professor" class="teacher-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-[#D5CCB4] bg-white text-[#3E4C59] hover:border-[#13293D]">Associate Professor</button>
+            <button data-desig="Assistant Professor" class="teacher-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-[#D5CCB4] bg-white text-[#3E4C59] hover:border-[#13293D]">Assistant Professor</button>
+            <button data-desig="Lecturer" class="teacher-pill px-3.5 py-1.5 rounded-full text-xs font-semibold border border-[#D5CCB4] bg-white text-[#3E4C59] hover:border-[#13293D]">Lecturer</button>
+          </div>
+        </div>
+
+        <div id="teachersGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="teachersEmpty" class="hidden text-center py-14 text-[#52606D]">
+          <i data-lucide="user-x" class="w-12 h-12 mx-auto mb-3 opacity-40"></i>
+          <p class="font-medium">No faculty members match your search.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STUDENTS VIEW ==================== -->
+    <section id="view-students" class="page-view hidden">
+      <div class="bg-[#13293D] text-white py-12 border-b-2 border-[#B8924A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#D9BE82]">Student Directory</span>
+            <h1 class="font-serif-classic text-3xl sm:text-4xl font-bold mt-1">Student Records</h1>
+            <p class="text-white/80 text-sm sm:text-base mt-2">Search by Student ID, filter by session and degree program (Honours / Masters), and upload profile photos.</p>
+          </div>
+          <button data-admin-tab="students" class="self-start md:self-auto px-4 py-2 rounded-lg btn-gold text-sm inline-flex items-center gap-1.5">
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Add New Student</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <!-- Program Tabs (Honours / Masters) -->
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div class="inline-flex rounded-xl p-1 bg-[#EAE3D2] border border-[#D5CCB4]">
+            <button data-program="All" class="program-tab px-4 py-2 rounded-lg text-sm font-semibold bg-[#13293D] text-white transition">All Students</button>
+            <button data-program="Honours" class="program-tab px-4 py-2 rounded-lg text-sm font-semibold text-[#13293D] hover:bg-white/60 transition">Honours (B.A.)</button>
+            <button data-program="Masters" class="program-tab px-4 py-2 rounded-lg text-sm font-semibold text-[#13293D] hover:bg-white/60 transition">Masters (M.A.)</button>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span id="studentCountLabel" class="text-xs sm:text-sm font-semibold text-[#52606D] mr-2"></span>
+            <div class="inline-flex rounded-lg border border-[#D5CCB4] bg-white overflow-hidden">
+              <button id="viewModeCard" class="p-2 bg-[#13293D] text-white" title="Card View"><i data-lucide="layout-grid" class="w-4 h-4"></i></button>
+              <button id="viewModeTable" class="p-2 text-[#52606D] hover:bg-[#FAF7F2]" title="Table View"><i data-lucide="table-2" class="w-4 h-4"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="heritage-card rounded-xl p-4 mb-8 grid sm:grid-cols-2 lg:grid-cols-12 gap-3 items-center">
+          <div class="sm:col-span-2 lg:col-span-5 relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="studentSearchInput" type="text" placeholder="Student ID, Registration No., Roll, or Name..." class="input-classic pl-10" />
+          </div>
+          <div class="lg:col-span-3">
+            <select id="studentSessionFilter" class="input-classic">
+              <option value="All">All Sessions</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <select id="studentBloodFilter" class="input-classic">
+              <option value="All">Blood Group (All)</option>
+              <option value="A+">A+</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B-">B-</option>
+              <option value="AB+">AB+</option>
+              <option value="AB-">AB-</option>
+              <option value="O+">O+</option>
+              <option value="O-">O-</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <button id="studentResetFilters" class="w-full py-2.5 px-3 rounded-lg border border-[#D5CCB4] bg-[#FAF7F2] hover:bg-[#EAE3D2] text-xs font-semibold text-[#13293D] transition">Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- Student Note -->
+        <div class="mb-6 text-xs text-[#52606D] bg-[#F2ECE0] border border-[#E5DEC9] rounded-lg px-4 py-2.5 flex items-center gap-2">
+          <i data-lucide="info" class="w-4 h-4 text-[#7A1E2B] shrink-0"></i>
+          <span>Initial student records shown below are <strong>sample entries</strong>. Click any card to upload a student portrait directly, or add/edit official records from the Admin Panel.</span>
+        </div>
+
+        <!-- Cards Container -->
+        <div id="studentsCardContainer" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+        <!-- Table Container -->
+        <div id="studentsTableContainer" class="hidden heritage-card rounded-xl overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left">
+              <thead class="bg-[#13293D] text-white text-xs uppercase tracking-wider">
+                <tr>
+                  <th class="px-4 py-3">Student</th>
+                  <th class="px-4 py-3">Student ID</th>
+                  <th class="px-4 py-3">Program &amp; Session</th>
+                  <th class="px-4 py-3">Reg. No. / Roll</th>
+                  <th class="px-4 py-3">Blood Group</th>
+                  <th class="px-4 py-3 text-right">Profile</th>
+                </tr>
+              </thead>
+              <tbody id="studentsTableBody" class="divide-y divide-[#E5DEC9] bg-white"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="studentsEmpty" class="hidden text-center py-14 text-[#52606D]">
+          <i data-lucide="search-x" class="w-12 h-12 mx-auto mb-3 opacity-40"></i>
+          <p class="font-medium">No students matched your search criteria.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STAFF VIEW ==================== -->
+    <section id="view-staff" class="page-view hidden">
+      <div class="bg-[#13293D] text-white py-12 border-b-2 border-[#B8924A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#D9BE82]">Office &amp; Support Staff</span>
+            <h1 class="font-serif-classic text-3xl sm:text-4xl font-bold mt-1">Department Staff</h1>
+            <p class="text-white/80 text-sm sm:text-base mt-2">Dedicated office and seminar personnel supporting department operations.</p>
+          </div>
+          <button data-admin-tab="staff" class="self-start md:self-auto px-4 py-2 rounded-lg btn-gold text-sm inline-flex items-center gap-1.5">
+            <i data-lucide="user-plus" class="w-4 h-4"></i>
+            <span>Add / Edit Staff</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <div class="heritage-card rounded-xl p-4 mb-8 flex flex-col sm:flex-row gap-3 items-center justify-between">
+          <div class="relative w-full max-w-md">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="staffSearchInput" type="text" placeholder="Search by name, designation, or Staff ID..." class="input-classic pl-10" />
+          </div>
+          <span class="text-xs text-[#52606D]">Initial staff entries are samples — update via Admin Panel.</span>
+        </div>
+
+        <div id="staffGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="staffEmpty" class="hidden text-center py-14 text-[#52606D]">
+          <i data-lucide="users" class="w-12 h-12 mx-auto mb-3 opacity-40"></i>
+          <p class="font-medium">No staff members found.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ADMIN PANEL VIEW ==================== -->
+    <section id="view-admin" class="page-view hidden">
+      <div class="bg-[#0D1E2E] text-white py-10 border-b-2 border-[#B8924A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#D9BE82]">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span>Admin Management Panel</span>
+            </div>
+            <h1 class="font-serif-classic text-2xl sm:text-3xl font-bold mt-1">Department Administration</h1>
+            <p class="text-white/75 text-xs sm:text-sm mt-1">Add, update, or remove slideshow banners, Chairman details, students, faculty, and staff records in real time.</p>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <div class="text-xs bg-white/10 border border-white/20 rounded-lg px-3.5 py-2 text-[#F3DFB4]">
+              Changes auto-save in your browser
+            </div>
+            <button id="adminLogoutBtn" type="button" class="hidden px-3.5 py-2 rounded-lg bg-[#7A1E2B] hover:bg-[#962838] text-white text-xs font-semibold inline-flex items-center gap-1.5 transition">
+              <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+              <span>Logout</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Login Screen (shown when logged out) -->
+      <div id="adminLoginGate" class="max-w-md mx-auto px-4 py-12">
+        <div class="heritage-card rounded-2xl overflow-hidden border-t-4 border-t-[#B8924A]">
+          <div class="bg-[#13293D] text-white px-6 py-6 text-center">
+            <div class="w-14 h-14 mx-auto rounded-full bg-[#7A1E2B] crest-ring flex items-center justify-center mb-3">
+              <i data-lucide="lock" class="w-6 h-6 text-[#E8CFA0]"></i>
+            </div>
+            <h2 class="font-serif-classic text-2xl font-bold">Admin Login</h2>
+            <p class="text-xs text-white/75 mt-1">Sign in to manage Department of English records</p>
+          </div>
+          <form id="adminLoginForm" class="p-6 space-y-4">
+            <div id="adminLoginError" class="hidden p-3 rounded-lg bg-[#FDF2F4] border border-[#F3CBD1] text-[#7A1E2B] text-xs font-semibold"></div>
+            <div>
+              <label for="loginUsername" class="block text-xs font-semibold text-[#3E4C59] mb-1">Username</label>
+              <input id="loginUsername" type="text" required autocomplete="username" placeholder="Enter admin username" class="input-classic" />
+            </div>
+            <div>
+              <label for="loginPassword" class="block text-xs font-semibold text-[#3E4C59] mb-1">Password</label>
+              <div class="relative">
+                <input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Enter password" class="input-classic pr-10" />
+                <button type="button" id="toggleLoginPwBtn" aria-label="Toggle password visibility" class="absolute right-3 top-1/2 -translate-y-1/2 text-[#52606D] hover:text-[#13293D]">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+            <button type="submit" class="w-full py-2.5 rounded-lg btn-primary text-sm font-semibold inline-flex items-center justify-center gap-2">
+              <i data-lucide="log-in" class="w-4 h-4"></i>
+              <span>Sign In to Admin Panel</span>
+            </button>
+            <div class="pt-3 border-t border-[#E5DEC9] text-[11px] text-[#52606D] bg-[#FAF7F2] rounded-lg p-3 leading-relaxed">
+              <strong class="text-[#13293D]">Default Demo Credentials:</strong><br/>
+              Username: <code class="px-1 py-0.5 bg-white border border-[#D5CCB4] rounded font-mono text-[#7A1E2B]">admin</code> &nbsp;|&nbsp;
+              Password: <code class="px-1 py-0.5 bg-white border border-[#D5CCB4] rounded font-mono text-[#7A1E2B]">ngcenglish2026</code><br/>
+              <span class="block mt-1">You can change these inside the <strong>Backup &amp; Security</strong> tab after signing in.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div id="adminWorkspace" class="hidden max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <!-- Admin Tabs -->
+        <div class="flex flex-wrap gap-2 mb-8">
+          <button data-atab="slideshow" class="tab-btn active px-4 py-2.5 rounded-lg border border-[#D5CCB4] bg-white text-sm font-semibold inline-flex items-center gap-2">
+            <i data-lucide="images" class="w-4 h-4"></i>
+            <span>Slideshow &amp; Banners</span>
+          </button>
+          <button data-atab="chairman" class="tab-btn px-4 py-2.5 rounded-lg border border-[#D5CCB4] bg-white text-sm font-semibold text-[#13293D] inline-flex items-center gap-2">
+            <i data-lucide="award" class="w-4 h-4"></i>
+            <span>Chairman &amp; Notice</span>
+          </button>
+          <button data-atab="students" class="tab-btn px-4 py-2.5 rounded-lg border border-[#D5CCB4] bg-white text-sm font-semibold text-[#13293D] inline-flex items-center gap-2">
+            <i data-lucide="users" class="w-4 h-4"></i>
+            <span>Students</span>
+          </button>
+          <button data-atab="teachers" class="tab-btn px-4 py-2.5 rounded-lg border border-[#D5CCB4] bg-white text-sm font-semibold text-[#13293D] inline-flex items-center gap-2">
+            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+            <span>Faculty</span>
+          </button>
+          <button data-atab="staff" class="tab-btn px-4 py-2.5 rounded-lg border border-[#D5CCB4] bg-white text-sm font-semibold text-[#13293D] inline-flex items-center gap-2">
+            <i data-lucide="briefcase" class="w-4 h-4"></i>
+            <span>Staff</span>
+          </button>
+          <button data-atab="backup" class="tab-btn px-4 py-2.5 rounded-lg border border-[#D5CCB4] bg-white text-sm font-semibold text-[#13293D] inline-flex items-center gap-2">
+            <i data-lucide="database" class="w-4 h-4"></i>
+            <span>Backup &amp; Security</span>
+          </button>
+        </div>
+
+        <!-- Admin Tab: Slideshow & Banners -->
+        <div id="admin-tab-slideshow" class="admin-panel space-y-6">
+          <div class="heritage-card rounded-2xl p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#E5DEC9]">
+              <div>
+                <h2 class="font-serif-classic text-xl font-bold text-[#13293D]">Homepage Motion Slideshow</h2>
+                <p class="text-xs text-[#52606D] mt-0.5">Upload new campus images or replace existing slides. Slides animate automatically on the front page with smooth cross-fade and Ken Burns motion.</p>
+              </div>
+              <button type="button" id="resetSlidesBtn" class="px-3.5 py-1.5 rounded-lg border border-[#D5CCB4] bg-[#FAF7F2] hover:border-[#7A1E2B] text-xs font-semibold text-[#7A1E2B]">Reset Default Slides</button>
+            </div>
+
+            <!-- Add New Slide Form -->
+            <form id="addSlideForm" class="p-4 rounded-xl bg-[#FAF7F2] border border-[#E5DEC9] grid sm:grid-cols-12 gap-3 items-end">
+              <div class="sm:col-span-5">
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Slide Caption</label>
+                <input id="newSlideCaption" type="text" required placeholder="e.g., Historic main campus building bathed in morning light..." class="input-classic" />
+              </div>
+              <div class="sm:col-span-4">
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Upload Image *</label>
+                <input id="newSlideFile" type="file" accept="image/*" required class="input-classic text-xs py-1.5" />
+              </div>
+              <div class="sm:col-span-3">
+                <button type="submit" class="w-full py-2.5 px-4 rounded-lg btn-primary text-sm font-semibold inline-flex items-center justify-center gap-1.5">
+                  <i data-lucide="plus" class="w-4 h-4"></i>
+                  <span>Add Slide</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Existing Slides Grid -->
+            <div id="adminSlidesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          </div>
+
+          <!-- About Library Image -->
+          <div class="heritage-card rounded-2xl p-6 space-y-4">
+            <h3 class="font-serif-classic text-lg font-bold text-[#13293D] pb-2 border-b border-[#E5DEC9]">About Page Library Image</h3>
+            <div class="flex flex-col sm:flex-row gap-5 items-start sm:items-center">
+              <img id="settingAboutPreview" src="" alt="About Library Preview" class="w-full sm:w-56 h-36 object-cover rounded-xl border border-[#D5CCB4]" />
+              <div class="space-y-3 flex-1">
+                <input id="settingAboutFile" type="file" accept="image/*" class="input-classic text-xs py-1.5 max-w-sm" />
+                <button type="button" id="resetAboutBtn" class="text-xs font-semibold text-[#7A1E2B] hover:underline block">Restore Default Library Image</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin Tab: Chairman & Notice -->
+        <div id="admin-tab-chairman" class="admin-panel hidden">
+          <div class="heritage-card rounded-2xl p-6 space-y-6">
+            <h2 class="font-serif-classic text-xl font-bold text-[#13293D] pb-3 border-b border-[#E5DEC9]">Chairman Profile &amp; Department Notice</h2>
+
+            <form id="adminChairmanForm" class="space-y-5">
+              <div>
+                <label class="block text-sm font-semibold text-[#13293D] mb-1.5">Top Notice Ribbon Text</label>
+                <input id="settingNoticeInput" type="text" class="input-classic" />
+              </div>
+
+              <div class="pt-4 border-t border-[#E5DEC9] grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Chairman's Full Name *</label>
+                  <input id="chName" type="text" required class="input-classic" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Designation *</label>
+                  <input id="chDesig" type="text" required placeholder="e.g., Associate Professor & Chairman" class="input-classic" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Academic Qualification</label>
+                  <input id="chQual" type="text" placeholder="e.g., Masters (English)" class="input-classic" />
+                </div>
+                <div class="sm:col-span-2 lg:col-span-3">
+                  <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Chairman's Welcome Message *</label>
+                  <textarea id="chMessage" rows="4" required class="input-classic"></textarea>
+                </div>
+                <div class="sm:col-span-2 lg:col-span-3 flex flex-wrap items-center gap-4">
+                  <div id="chPhotoPreviewWrap"></div>
+                  <div class="space-y-1.5">
+                    <label class="block text-xs font-semibold text-[#3E4C59]">Chairman's Portrait Photo</label>
+                    <input id="chPhotoFile" type="file" accept="image/*" class="input-classic text-xs py-1.5 max-w-xs" />
+                    <button type="button" id="chPhotoClearBtn" class="text-xs font-semibold text-[#7A1E2B] hover:underline">Remove Photo</button>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="px-6 py-2.5 rounded-lg btn-primary text-sm font-semibold inline-flex items-center gap-2">
+                <i data-lucide="save" class="w-4 h-4"></i>
+                <span>Save Chairman &amp; Notice</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Admin Tab: Students -->
+        <div id="admin-tab-students" class="admin-panel hidden space-y-6">
+          <div class="heritage-card rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-5 pb-3 border-b border-[#E5DEC9]">
+              <h2 id="studentFormTitle" class="font-serif-classic text-xl font-bold text-[#13293D]">Add New Student</h2>
+              <button id="studentFormResetBtn" type="button" class="text-xs font-semibold text-[#7A1E2B] hover:underline hidden">Cancel / Reset Form</button>
+            </div>
+            <form id="adminStudentForm" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <input type="hidden" id="sEditId" />
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Student Name *</label>
+                <input id="sName" type="text" required placeholder="e.g., Tanvir Ahmed" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Father's Name *</label>
+                <input id="sFather" type="text" required placeholder="Full name" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Mother's Name *</label>
+                <input id="sMother" type="text" required placeholder="Full name" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Program *</label>
+                <select id="sProgram" required class="input-classic">
+                  <option value="Honours">Honours (B.A.)</option>
+                  <option value="Masters">Masters (M.A.)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Session *</label>
+                <input id="sSession" type="text" required placeholder="e.g., 2023-24" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Class / Year *</label>
+                <select id="sClassYear" required class="input-classic">
+                  <option value="1st Year">1st Year</option>
+                  <option value="2nd Year">2nd Year</option>
+                  <option value="3rd Year">3rd Year</option>
+                  <option value="4th Year">4th Year</option>
+                  <option value="Masters Final">Masters Final</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Student ID *</label>
+                <input id="sStudentId" type="text" required placeholder="e.g., ENG-23-001" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Registration Number *</label>
+                <input id="sRegNo" type="text" required placeholder="e.g., 23211004567" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Class Roll *</label>
+                <input id="sRoll" type="text" required placeholder="e.g., 101" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Blood Group *</label>
+                <select id="sBlood" required class="input-classic">
+                  <option value="A+">A+</option>
+                  <option value="A-">A-</option>
+                  <option value="B+">B+</option>
+                  <option value="B-">B-</option>
+                  <option value="AB+">AB+</option>
+                  <option value="AB-">AB-</option>
+                  <option value="O+">O+</option>
+                  <option value="O-">O-</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Phone (Optional)</label>
+                <input id="sPhone" type="text" placeholder="01XXXXXXXXX" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Upload Photo (Optional)</label>
+                <input id="sPhotoFile" type="file" accept="image/*" class="input-classic text-xs py-1.5" />
+                <div id="sPhotoPreviewWrap" class="hidden mt-2 flex items-center gap-2">
+                  <img id="sPhotoPreview" src="" alt="Preview" class="w-10 h-10 rounded-full object-cover border border-[#B8924A]" />
+                  <button type="button" id="sPhotoClearBtn" class="text-xs text-[#7A1E2B] underline">Remove Photo</button>
+                </div>
+              </div>
+              <div class="sm:col-span-2 lg:col-span-3 pt-2 flex flex-wrap gap-3">
+                <button type="submit" class="px-6 py-2.5 rounded-lg btn-primary text-sm font-semibold inline-flex items-center gap-2">
+                  <i data-lucide="save" class="w-4 h-4"></i>
+                  <span id="sSubmitBtnText">Save Student Record</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="heritage-card rounded-2xl overflow-hidden">
+            <div class="px-6 py-4 bg-[#F2ECE0] border-b border-[#E5DEC9] flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-serif-classic font-bold text-[#13293D]">Saved Student Records</h3>
+              <span id="adminStudentCount" class="text-xs font-semibold text-[#52606D]"></span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-[#13293D] text-white text-xs">
+                  <tr>
+                    <th class="px-4 py-2.5">Name &amp; ID</th>
+                    <th class="px-4 py-2.5">Program &amp; Session</th>
+                    <th class="px-4 py-2.5">Reg. / Roll</th>
+                    <th class="px-4 py-2.5">Blood</th>
+                    <th class="px-4 py-2.5 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="adminStudentsTable" class="divide-y divide-[#E5DEC9] bg-white"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin Tab: Teachers -->
+        <div id="admin-tab-teachers" class="admin-panel hidden space-y-6">
+          <div class="heritage-card rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-5 pb-3 border-b border-[#E5DEC9]">
+              <h2 id="teacherFormTitle" class="font-serif-classic text-xl font-bold text-[#13293D]">Add New Faculty Member</h2>
+              <button id="teacherFormResetBtn" type="button" class="text-xs font-semibold text-[#7A1E2B] hover:underline hidden">Cancel / Reset Form</button>
+            </div>
+            <form id="adminTeacherForm" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <input type="hidden" id="tEditId" />
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Full Name *</label>
+                <input id="tName" type="text" required placeholder="Faculty full name" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Designation *</label>
+                <select id="tDesignation" required class="input-classic">
+                  <option value="Professor">Professor</option>
+                  <option value="Associate Professor">Associate Professor</option>
+                  <option value="Assistant Professor">Assistant Professor</option>
+                  <option value="Lecturer">Lecturer</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Teacher ID *</label>
+                <input id="tTeacherId" type="text" required placeholder="e.g., ENG-T-06" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Academic Qualification</label>
+                <input id="tQualification" type="text" placeholder="e.g., MA (English)" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Role / Note (Optional)</label>
+                <input id="tRole" type="text" placeholder="e.g., Head of Department" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Upload Photo (Optional)</label>
+                <input id="tPhotoFile" type="file" accept="image/*" class="input-classic text-xs py-1.5" />
+                <div id="tPhotoPreviewWrap" class="hidden mt-2 flex items-center gap-2">
+                  <img id="tPhotoPreview" src="" alt="Preview" class="w-10 h-10 rounded-full object-cover border border-[#B8924A]" />
+                  <button type="button" id="tPhotoClearBtn" class="text-xs text-[#7A1E2B] underline">Remove Photo</button>
+                </div>
+              </div>
+              <div class="sm:col-span-2 lg:col-span-3 pt-2">
+                <button type="submit" class="px-6 py-2.5 rounded-lg btn-primary text-sm font-semibold inline-flex items-center gap-2">
+                  <i data-lucide="save" class="w-4 h-4"></i>
+                  <span id="tSubmitBtnText">Save Faculty Member</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="heritage-card rounded-2xl overflow-hidden">
+            <div class="px-6 py-4 bg-[#F2ECE0] border-b border-[#E5DEC9]">
+              <h3 class="font-serif-classic font-bold text-[#13293D]">Saved Faculty Directory</h3>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-[#13293D] text-white text-xs">
+                  <tr>
+                    <th class="px-4 py-2.5">Name</th>
+                    <th class="px-4 py-2.5">Designation &amp; Role</th>
+                    <th class="px-4 py-2.5">ID</th>
+                    <th class="px-4 py-2.5">Qualification</th>
+                    <th class="px-4 py-2.5 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="adminTeachersTable" class="divide-y divide-[#E5DEC9] bg-white"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin Tab: Staff -->
+        <div id="admin-tab-staff" class="admin-panel hidden space-y-6">
+          <div class="heritage-card rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-5 pb-3 border-b border-[#E5DEC9]">
+              <h2 id="staffFormTitle" class="font-serif-classic text-xl font-bold text-[#13293D]">Add New Staff Member</h2>
+              <button id="staffFormResetBtn" type="button" class="text-xs font-semibold text-[#7A1E2B] hover:underline hidden">Cancel / Reset Form</button>
+            </div>
+            <form id="adminStaffForm" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <input type="hidden" id="stEditId" />
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Full Name *</label>
+                <input id="stName" type="text" required placeholder="Staff full name" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Designation *</label>
+                <input id="stDesignation" type="text" required placeholder="e.g., Office Assistant" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Staff ID *</label>
+                <input id="stStaffId" type="text" required placeholder="e.g., ENG-S-03" class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Phone (Optional)</label>
+                <input id="stPhone" type="text" placeholder="01XXXXXXXXX" class="input-classic" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">Upload Photo (Optional)</label>
+                <input id="stPhotoFile" type="file" accept="image/*" class="input-classic text-xs py-1.5" />
+                <div id="stPhotoPreviewWrap" class="hidden mt-2 flex items-center gap-2">
+                  <img id="stPhotoPreview" src="" alt="Preview" class="w-10 h-10 rounded-full object-cover border border-[#B8924A]" />
+                  <button type="button" id="stPhotoClearBtn" class="text-xs text-[#7A1E2B] underline">Remove Photo</button>
+                </div>
+              </div>
+              <div class="sm:col-span-2 lg:col-span-3 pt-2">
+                <button type="submit" class="px-6 py-2.5 rounded-lg btn-primary text-sm font-semibold inline-flex items-center gap-2">
+                  <i data-lucide="save" class="w-4 h-4"></i>
+                  <span id="stSubmitBtnText">Save Staff Member</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="heritage-card rounded-2xl overflow-hidden">
+            <div class="px-6 py-4 bg-[#F2ECE0] border-b border-[#E5DEC9]">
+              <h3 class="font-serif-classic font-bold text-[#13293D]">Saved Staff Directory</h3>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-[#13293D] text-white text-xs">
+                  <tr>
+                    <th class="px-4 py-2.5">Name</th>
+                    <th class="px-4 py-2.5">Designation</th>
+                    <th class="px-4 py-2.5">ID</th>
+                    <th class="px-4 py-2.5">Phone</th>
+                    <th class="px-4 py-2.5 text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="adminStaffTable" class="divide-y divide-[#E5DEC9] bg-white"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admin Tab: Backup & Reset -->
+        <div id="admin-tab-backup" class="admin-panel hidden">
+          <div class="heritage-card rounded-2xl p-6 space-y-6">
+            <h2 class="font-serif-classic text-xl font-bold text-[#13293D] pb-3 border-b border-[#E5DEC9]">Data Backup, Import &amp; Reset</h2>
+            <p class="text-sm text-[#52606D] leading-relaxed">
+              All department data (slides, Chairman profile, students, faculty, and staff) is saved locally in your browser. Export a JSON backup to archive your data or transfer it to another device.
+            </p>
+            <div class="grid sm:grid-cols-3 gap-4">
+              <button id="exportJsonBtn" class="p-5 rounded-xl border border-[#D5CCB4] bg-[#FAF7F2] hover:border-[#13293D] text-left transition">
+                <i data-lucide="download" class="w-6 h-6 text-[#13293D] mb-2"></i>
+                <div class="font-bold text-sm text-[#13293D]">Export JSON Backup</div>
+                <div class="text-xs text-[#52606D] mt-1">Download all current records.</div>
+              </button>
+
+              <label class="p-5 rounded-xl border border-[#D5CCB4] bg-[#FAF7F2] hover:border-[#13293D] text-left transition cursor-pointer">
+                <i data-lucide="upload" class="w-6 h-6 text-[#2F5D50] mb-2"></i>
+                <div class="font-bold text-sm text-[#13293D]">Import JSON Backup</div>
+                <div class="text-xs text-[#52606D] mt-1">Restore from a saved backup file.</div>
+                <input id="importJsonInput" type="file" accept="application/json" class="hidden" />
+              </label>
+
+              <button id="resetAllDataBtn" class="p-5 rounded-xl border border-[#F3CBD1] bg-[#FDF2F4] hover:border-[#7A1E2B] text-left transition">
+                <i data-lucide="rotate-ccw" class="w-6 h-6 text-[#7A1E2B] mb-2"></i>
+                <div class="font-bold text-sm text-[#7A1E2B]">Reset Default Data</div>
+                <div class="text-xs text-[#52606D] mt-1">Restore initial website state.</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="heritage-card rounded-2xl p-6 space-y-5 mt-6">
+            <h2 class="font-serif-classic text-xl font-bold text-[#13293D] pb-3 border-b border-[#E5DEC9]">Admin Login Credentials</h2>
+            <p class="text-xs text-[#52606D]">
+              Update the username and password used to unlock the Admin Panel in this browser. For a live public deployment, pair this front end with server-side authentication.
+            </p>
+            <form id="changeCredentialsForm" class="grid sm:grid-cols-3 gap-4 items-end">
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">New Username *</label>
+                <input id="credNewUser" type="text" required class="input-classic" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-[#3E4C59] mb-1">New Password *</label>
+                <input id="credNewPass" type="password" required minlength="4" placeholder="Minimum 4 characters" class="input-classic" />
+              </div>
+              <div>
+                <button type="submit" class="w-full py-2.5 px-4 rounded-lg btn-primary text-sm font-semibold inline-flex items-center justify-center gap-2">
+                  <i data-lucide="key-round" class="w-4 h-4"></i>
+                  <span>Update Credentials</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#0D1E2E] text-white/85 border-t-4 border-[#B8924A] mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div>
+        <div class="font-serif-classic text-lg font-bold text-white">Department of English</div>
+        <div class="text-xs text-[#D9BE82] font-medium mb-3">Noakhali Government College • Education is Light</div>
+        <p class="text-xs text-white/70 leading-relaxed">
+          Maijdee Court, Sadar, Noakhali-3800, Bangladesh.<br />
+          Est. 1 March 1963 | National University Code: 4201 | EIIN: 107659
+        </p>
+      </div>
+      <div>
+        <h4 class="font-serif-classic text-sm font-bold text-[#D9BE82] mb-3">Quick Navigation</h4>
+        <ul class="space-y-1.5 text-xs">
+          <li><button data-nav="home" class="hover:text-[#D9BE82] transition">Home</button></li>
+          <li><button data-nav="about" class="hover:text-[#D9BE82] transition">About the Department</button></li>
+          <li><button data-nav="teachers" class="hover:text-[#D9BE82] transition">Faculty Directory</button></li>
+          <li><button data-nav="students" class="hover:text-[#D9BE82] transition">Students (Honours &amp; Masters)</button></li>
+          <li><button data-nav="staff" class="hover:text-[#D9BE82] transition">Office &amp; Support Staff</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-serif-classic text-sm font-bold text-[#D9BE82] mb-3">Portal Administration</h4>
+        <p class="text-xs text-white/70 leading-relaxed mb-3">
+          Use the Admin Panel to manage homepage slideshow images, Chairman profile, faculty, students, and staff records.
+        </p>
+        <button data-nav="admin" class="px-4 py-2 rounded-lg btn-gold text-xs inline-flex items-center gap-1.5">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+          <span>Open Admin Panel</span>
+        </button>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-4 text-center text-xs text-white/55 px-4">
+      © <span id="currentYear"></span> Department of English, Noakhali Government College. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Detail Modal (Student / Faculty) -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#0D1E2E]/70 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border-2 border-[#B8924A]/60 overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="bg-[#13293D] text-white px-5 py-4 flex items-center justify-between">
+        <h3 id="modalTitle" class="font-serif-classic font-bold text-lg">Details</h3>
+        <button id="closeDetailModal" class="p-1.5 rounded-lg hover:bg-white/15 transition" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="p-6 overflow-y-auto space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#0D1E2E]/70 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl max-w-sm w-full shadow-2xl border border-[#E5DEC9] p-6 space-y-4">
+      <h3 id="confirmTitle" class="font-serif-classic font-bold text-lg text-[#13293D]">Confirm Action</h3>
+      <p id="confirmMessage" class="text-sm text-[#52606D]"></p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button id="confirmCancelBtn" class="px-4 py-2 rounded-lg border border-[#D5CCB4] text-sm font-medium text-[#3E4C59] hover:bg-[#FAF7F2]">Cancel</button>
+        <button id="confirmOkBtn" class="px-4 py-2 rounded-lg btn-burgundy text-sm font-semibold">Yes, Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-[#13293D] text-white px-4 py-3 rounded-xl shadow-xl border-l-4 border-[#B8924A] flex items-center gap-2.5 text-sm">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#D9BE82] shrink-0"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
